@@ -1,0 +1,13 @@
+local Players = game:GetService("Players")
+local LocalPlayer = Players.LocalPlayer
+local PlayerGUI = Players:FindFirstChild("PlayerGUI")
+local UIS = game:GetService("UserInputService")
+
+
+local SGUI = Instance.new("ScreenGUI")
+local baseFrame = Instance.new("Frame")
+local baseFrameCorner = Instance.new("UICorner")
+
+baseFrame.BackgroundTransparency = .1
+baseFrame.BackgroundColor3 = Color3.new(.05, .05, .05)
+baseFrame.Size = UDim2.new(0, 100, 0, 200)
